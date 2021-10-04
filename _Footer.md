@@ -1,0 +1,1 @@
+Todo el material se encuentra disponible bajo los términos de la GPLv3
