@@ -1,1 +1,5 @@
-Welcome to the SyAWiki wiki!
+### Bienvenidos!
+
+En esta wiki voy a recopilar todas mis experiencias, problemas, curiosidades y aprendizajes obtenidos mientras realizo las prácticas de SyA.
+
+Por _Óscar Martínez Martínez_
