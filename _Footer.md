@@ -1,1 +1,1 @@
-Todo el material se encuentra disponible bajo los términos de la GPLv3
+Everything is under the GPLv3
