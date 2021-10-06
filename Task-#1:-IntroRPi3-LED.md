@@ -13,7 +13,6 @@ My program starts the GPIOS, tests different intensities for the led, and keeps 
 ### Learnings
 I had already worked with a raspi and gpios, so this was for me a refreshment. I remembered about the raspi's pinout. 
 
-![Pinout](https://user-images.githubusercontent.com/90764547/135861328-a630ce55-4f3e-421b-8bad-0cdc4adc312d.png)
-
+![GPIO-Pinout-Diagram-2](https://user-images.githubusercontent.com/90764547/136182122-6a1dc531-cdb5-4c7a-a3ab-c37b87b9e178.png)
 
 
